@@ -42,10 +42,10 @@ AudioSource:
   m_GameObject: {fileID: 9219661951323782430}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  OutputAudioMixerGroup: {fileID: 24300002, guid: 204ae77320b536d459d12c2126255a73, type: 2}
+  m_audioClip: {fileID: 8300000, guid: 7eef9e4b0e4234e44be5b70e5189fc29, type: 3}
+  m_Resource: {fileID: 8300000, guid: 7eef9e4b0e4234e44be5b70e5189fc29, type: 3}
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -142,10 +142,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0623dc31cff7f3548b8a16c384c108d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bgmSource: {fileID: 0}
+  bgmSource: {fileID: 9111665291944615891}
   bgmList:
-  - {fileID: 8300000, guid: b4208a2506861604fa44b4a250a136f9, type: 3}
-  - {fileID: 8300000, guid: 7966628148e57864aa6e7e633ceac2c3, type: 3}
-  - {fileID: 8300000, guid: 98eed69c73c49744cab1af985be2676f, type: 3}
-  - {fileID: 8300000, guid: 0f88e74a6508bb0409225de7fcf5a2a8, type: 3}
-  - {fileID: 8300000, guid: ba33fcb3fa0e92d4e88f722bfc1800b3, type: 3}
+  - {fileID: 8300000, guid: 7eef9e4b0e4234e44be5b70e5189fc29, type: 3}
+  - {fileID: 8300000, guid: 22681257f142b3345ab6344a7e4efb72, type: 3}
+  - {fileID: 8300000, guid: b10f07de99fdf42439dc454d69162a76, type: 3}
+  - {fileID: 8300000, guid: 459ba4e8dc4832a44a5d2a9630846515, type: 3}
+  - {fileID: 8300000, guid: e1254ca5dc2106448b5d972865d772b2, type: 3}
+  - {fileID: 8300000, guid: b3aae73273670de4da5fed355b680601, type: 3}
+  - {fileID: 8300000, guid: 1e17dde5b92246c499d8f4eae36c11aa, type: 3}
+  - {fileID: 8300000, guid: 2bab7ef85fd524149a9b88ab41728cbc, type: 3}
+  - {fileID: 8300000, guid: f70f0b0815804344f9e3cc8cd7655fbc, type: 3}
+  - {fileID: 8300000, guid: 65815f6d6e98fbf479043c363c263b89, type: 3}
+  - {fileID: 8300000, guid: 3fd6b4a05165e1a459bba1cf3b17a80e, type: 3}
+  - {fileID: 8300000, guid: 38eed799dba1dc84c8a0dd394dc9ba42, type: 3}
+  - {fileID: 8300000, guid: 8f6e7fe55966a974496e21b52f0fe8c9, type: 3}
+  - {fileID: 8300000, guid: 9d49eaa4557536946a2ca78ecc71ef68, type: 3}
+  - {fileID: 8300000, guid: 491d4e824b9d7294aa070339a1c38743, type: 3}
+  - {fileID: 8300000, guid: 19f1180eb193eea4e861b44ad8caaf1e, type: 3}
+  - {fileID: 8300000, guid: 1f6bf8e5c8d855247bf6eb3f36140d08, type: 3}
+  - {fileID: 8300000, guid: e59204bc273e73a48992d2e9608eadac, type: 3}
+  - {fileID: 8300000, guid: 899b03612a2c52c449bdd056693cb4cb, type: 3}
+  - {fileID: 8300000, guid: 2026640b0daf2c6418bad52b4af50feb, type: 3}
+  - {fileID: 8300000, guid: 4931ba6d883040b4ba6dcf02d018e4fe, type: 3}
+  - {fileID: 8300000, guid: 4c113293926ee54408ac9ff61d7b03d8, type: 3}
+  - {fileID: 8300000, guid: ba84e80d03dd58b43a63cb77e10f5eb2, type: 3}
+  - {fileID: 8300000, guid: 949519fd22dd38a47b9322a03f1b47da, type: 3}
+  - {fileID: 8300000, guid: 949519fd22dd38a47b9322a03f1b47da, type: 3}
+  currentBGMName: 

@@ -2408,6 +2408,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1843366244}
+        m_TargetAssemblyTypeName: UIModalManager, Assembly-CSharp
+        m_MethodName: OpenWindow
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 191936557}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &274108360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2483,15 +2495,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1300755904191072597, guid: f60ce1021f389aa468a6298e7c092ebc, type: 3}
       propertyPath: m_Color.b
-      value: 0.8113208
+      value: 0.735849
       objectReference: {fileID: 0}
     - target: {fileID: 1300755904191072597, guid: f60ce1021f389aa468a6298e7c092ebc, type: 3}
       propertyPath: m_Color.g
-      value: 0.67737633
+      value: 0.735849
       objectReference: {fileID: 0}
     - target: {fileID: 1300755904191072597, guid: f60ce1021f389aa468a6298e7c092ebc, type: 3}
       propertyPath: m_Color.r
-      value: 0.68407357
+      value: 0.735849
       objectReference: {fileID: 0}
     - target: {fileID: 2907315409928888043, guid: f60ce1021f389aa468a6298e7c092ebc, type: 3}
       propertyPath: m_Pivot.x
@@ -4849,6 +4861,18 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1843366244}
+        m_TargetAssemblyTypeName: UIModalManager, Assembly-CSharp
+        m_MethodName: OpenWindow
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 2077520564}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -10586,7 +10610,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1151523617
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12555,6 +12579,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1843366244}
+        m_TargetAssemblyTypeName: UIModalManager, Assembly-CSharp
+        m_MethodName: OpenWindow
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1923824617}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1282454210
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13166,6 +13202,18 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1843366244}
+        m_TargetAssemblyTypeName: UIModalManager, Assembly-CSharp
+        m_MethodName: OpenWindow
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 567396567}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -14998,6 +15046,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1843366244}
+        m_TargetAssemblyTypeName: UIModalManager, Assembly-CSharp
+        m_MethodName: OpenWindow
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 947073751}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1646967904
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15907,11 +15967,6 @@ MonoBehaviour:
   messageText: {fileID: 1681024246}
   okButton: {fileID: 95867828}
   cancelButton: {fileID: 4113036}
---- !u!82 &1706466150 stripped
-AudioSource:
-  m_CorrespondingSourceObject: {fileID: 9111665291944615891, guid: de6137325beefa147aa5283aae86982b, type: 3}
-  m_PrefabInstance: {fileID: 7644478734410550306}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1708888819
 GameObject:
   m_ObjectHideFlags: 0
@@ -16417,6 +16472,18 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1843366244}
+        m_TargetAssemblyTypeName: UIModalManager, Assembly-CSharp
+        m_MethodName: OpenWindow
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 1487543509}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -17570,6 +17637,51 @@ MonoBehaviour:
   m_EffectColor: {r: 0, g: 0, b: 0, a: 1}
   m_EffectDistance: {x: 2, y: -2}
   m_UseGraphicAlpha: 1
+--- !u!1 &1843366242
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1843366243}
+  - component: {fileID: 1843366244}
+  m_Layer: 0
+  m_Name: UIModalManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1843366243
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843366242}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2000.4038, y: 892.6007, z: -37.34669}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1843366244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843366242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c01b88c040729124c8a5ac14bd21f857, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  inputBlocker: {fileID: 0}
 --- !u!1 &1854699311
 GameObject:
   m_ObjectHideFlags: 0
@@ -17771,15 +17883,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6699951098810757706, guid: c58a21acb5c5cac4fbefac08a7a1745f, type: 3}
       propertyPath: m_Color.b
-      value: 0.8113208
+      value: 0.735849
       objectReference: {fileID: 0}
     - target: {fileID: 6699951098810757706, guid: c58a21acb5c5cac4fbefac08a7a1745f, type: 3}
       propertyPath: m_Color.g
-      value: 0.67737633
+      value: 0.735849
       objectReference: {fileID: 0}
     - target: {fileID: 6699951098810757706, guid: c58a21acb5c5cac4fbefac08a7a1745f, type: 3}
       propertyPath: m_Color.r
-      value: 0.68407357
+      value: 0.735849
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -21129,15 +21241,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5485726121639129071, guid: 9dc20b51e38c96545b753a11d9123767, type: 3}
       propertyPath: m_Color.b
-      value: 0.8113208
+      value: 0.735849
       objectReference: {fileID: 0}
     - target: {fileID: 5485726121639129071, guid: 9dc20b51e38c96545b753a11d9123767, type: 3}
       propertyPath: m_Color.g
-      value: 0.67737633
+      value: 0.735849
       objectReference: {fileID: 0}
     - target: {fileID: 5485726121639129071, guid: 9dc20b51e38c96545b753a11d9123767, type: 3}
       propertyPath: m_Color.r
-      value: 0.68407357
+      value: 0.735849
       objectReference: {fileID: 0}
     - target: {fileID: 5520725376341534720, guid: 9dc20b51e38c96545b753a11d9123767, type: 3}
       propertyPath: m_EffectColor.b
@@ -21295,142 +21407,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: bgmSource
-      value: 
-      objectReference: {fileID: 1706466150}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: bgmList.Array.size
-      value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[0]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eef9e4b0e4234e44be5b70e5189fc29, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[1]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 22681257f142b3345ab6344a7e4efb72, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[2]'
-      value: 
-      objectReference: {fileID: 8300000, guid: b10f07de99fdf42439dc454d69162a76, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[3]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 459ba4e8dc4832a44a5d2a9630846515, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[4]'
-      value: 
-      objectReference: {fileID: 8300000, guid: e1254ca5dc2106448b5d972865d772b2, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[5]'
-      value: 
-      objectReference: {fileID: 8300000, guid: b3aae73273670de4da5fed355b680601, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[6]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 1e17dde5b92246c499d8f4eae36c11aa, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[7]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 2bab7ef85fd524149a9b88ab41728cbc, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[8]'
-      value: 
-      objectReference: {fileID: 8300000, guid: f70f0b0815804344f9e3cc8cd7655fbc, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[9]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 65815f6d6e98fbf479043c363c263b89, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[10]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 3fd6b4a05165e1a459bba1cf3b17a80e, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[11]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 38eed799dba1dc84c8a0dd394dc9ba42, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[12]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 8f6e7fe55966a974496e21b52f0fe8c9, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[13]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 9d49eaa4557536946a2ca78ecc71ef68, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[14]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 491d4e824b9d7294aa070339a1c38743, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[15]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 19f1180eb193eea4e861b44ad8caaf1e, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[16]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 1f6bf8e5c8d855247bf6eb3f36140d08, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[17]'
-      value: 
-      objectReference: {fileID: 8300000, guid: e59204bc273e73a48992d2e9608eadac, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[18]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 899b03612a2c52c449bdd056693cb4cb, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[19]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 2026640b0daf2c6418bad52b4af50feb, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[20]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 4931ba6d883040b4ba6dcf02d018e4fe, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[21]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 4c113293926ee54408ac9ff61d7b03d8, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[22]'
-      value: 
-      objectReference: {fileID: 8300000, guid: ba84e80d03dd58b43a63cb77e10f5eb2, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[23]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 949519fd22dd38a47b9322a03f1b47da, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[24]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 949519fd22dd38a47b9322a03f1b47da, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[25]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 949519fd22dd38a47b9322a03f1b47da, type: 3}
-    - target: {fileID: 6339224999531471285, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: 'bgmList.Array.data[26]'
-      value: 
-      objectReference: {fileID: 8300000, guid: 949519fd22dd38a47b9322a03f1b47da, type: 3}
-    - target: {fileID: 9111665291944615891, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: Loop
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9111665291944615891, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: m_Resource
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eef9e4b0e4234e44be5b70e5189fc29, type: 3}
-    - target: {fileID: 9111665291944615891, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: m_audioClip
-      value: 
-      objectReference: {fileID: 8300000, guid: 7eef9e4b0e4234e44be5b70e5189fc29, type: 3}
-    - target: {fileID: 9111665291944615891, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: m_PlayOnAwake
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9111665291944615891, guid: de6137325beefa147aa5283aae86982b, type: 3}
-      propertyPath: OutputAudioMixerGroup
-      value: 
-      objectReference: {fileID: 24300002, guid: 204ae77320b536d459d12c2126255a73, type: 2}
     - target: {fileID: 9219661951323782430, guid: de6137325beefa147aa5283aae86982b, type: 3}
       propertyPath: m_Name
       value: AudioManager
@@ -21456,3 +21432,4 @@ SceneRoots:
   - {fileID: 7644478734410550306}
   - {fileID: 1680589068}
   - {fileID: 1620459710}
+  - {fileID: 1843366243}
